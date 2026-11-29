@@ -96,6 +96,7 @@
         'expert-welcome': "Bonjour ! Je suis l'expert des voyages de Matthew Flinders. Posez-moi vos questions sur ses campagnes australiennes, du <em>Tom Thumb</em> (1795) à l'<em>Investigator</em> (1801-1803) : les noms qu'il a donnés et leur origine, les routes de ses navires jour après jour, ce que racontent son récit et son journal de navigation, ou les hommes qui l'ont accompagné. Je connais aussi les expéditions françaises d'Entrecasteaux et Baudin.",
         'expert-q1': "Pourquoi Flinders a-t-il été retenu prisonnier à l'île de France ?",
         'expert-q2': "Que se sont dit Flinders et Baudin lors de leur rencontre à Encounter Bay ?",
+        'expert-q3': "Peux-tu me faire une analyse comparative détaillée de l'expédition de Baudin et de celle de Flinders ?",
 
         // --- Objet ---
         'fl-objet-audio-title': "Les voyages de Flinders",
@@ -212,6 +213,7 @@
         'expert-welcome': "Hello! I'm the expert on Matthew Flinders's voyages. Ask me about his Australian campaigns, from the <em>Tom Thumb</em> (1795) to the <em>Investigator</em> (1801–1803): the names he gave and where they come from, his ships' routes day by day, what his narrative and his logbook tell, or the men who sailed with him. I also know the French expeditions of d'Entrecasteaux and Baudin.",
         'expert-q1': "Why was Flinders held prisoner on the Isle de France?",
         'expert-q2': "What did Flinders and Baudin say to each other when they met at Encounter Bay?",
+        'expert-q3': "Can you give me a detailed comparative analysis of the Baudin expedition and the Flinders expedition?",
 
         // --- Aim ---
         'fl-objet-audio-title': "Flinders's voyages",

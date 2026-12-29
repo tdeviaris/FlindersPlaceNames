@@ -119,6 +119,7 @@
         'resources-journals-description': "Le récit publié de Flinders et son journal de navigation, jour après jour, côte à côte.",
         'resources-ships-subtitle': "Les navires de Flinders",
         'resources-ships-description': "Du <em>Reliance</em> à la <em>Cumberland</em>, en passant par le <em>Tom Thumb</em>, le <em>Norfolk</em> et l'<em>Investigator</em>.",
+        'resources-ships-3d': "<a class=\"maquette-3d\" href=\"ships.html#3d-investigator\">Maquette 3D de l'<em>Investigator</em></a>",
         'resources-glossary-subtitle': "Le vocabulaire de marine de Flinders",
         'resources-glossary-description': "Les termes de navigation, d'hydrographie et de vie à bord relevés dans <em>A Voyage to Terra Australis</em> et dans le journal de l'<em>Investigator</em>.",
 
@@ -236,6 +237,7 @@
         'resources-journals-description': "Flinders's published narrative and his logbook, day by day, side by side.",
         'resources-ships-subtitle': "Flinders's ships",
         'resources-ships-description': "From the <em>Reliance</em> to the <em>Cumberland</em>, by way of the <em>Tom Thumb</em>, the <em>Norfolk</em> and the <em>Investigator</em>.",
+        'resources-ships-3d': "<a class=\"maquette-3d\" href=\"ships.html#3d-investigator\">3D model of the <em>Investigator</em></a>",
         'resources-glossary-subtitle': "Flinders's seafaring vocabulary",
         'resources-glossary-description': "Terms of navigation, hydrography and shipboard life found in <em>A Voyage to Terra Australis</em> and in the <em>Investigator</em>'s log.",
 

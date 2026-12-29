@@ -26,9 +26,11 @@
         .specs ul { margin: 0; padding-left: 18px; }
         .specs li { margin: 4px 0; }
         @media (max-width: 860px) { .columns { grid-template-columns: 1fr; } .text { text-align: left; } }
-        /* Sous le tableau, le visuel occupe la hauteur restée libre à côté du texte. L'image est plus haute que nécessaire :
-           seuls du ciel et de la mer sont rognés, jamais le navire. */
-        .fiche {
+        /* En haut de la fiche : les vues cotées et, à côté, le visuel 3D, qui en prend toute la hauteur. L'image est plus haute
+           que nécessaire : seuls du ciel et de la mer sont rognés, jamais le navire. */
+        .visuels { margin-bottom: 28px; }
+        .visuels .figure { margin: 0; }
+        .modele-3d {
             align-self: stretch;
             display: flex;
             flex-direction: column;
@@ -68,7 +70,7 @@
 
         .bouton-3d {
             display: block;
-            margin: 22px auto 0;
+            margin: 0 auto;
             padding: 12px 26px;
             border: 0;
             border-radius: 999px;
@@ -151,6 +153,24 @@
     <main class="container">
     <div data-lang="fr">
         <h1>L'<em>Investigator</em>, sloop de découverte (1795-1872)</h1>
+        <div class="columns visuels">
+            <figure class="figure">
+                <picture>
+                    <source srcset="img/flinders/navire-investigator-vues-fr.avif" type="image/avif">
+                    <img src="img/flinders/navire-investigator-vues-fr.jpg" width="2120" height="2426" alt="Vue de dessus et profil de l'Investigator, avec la serre et les canots à l'arrière" loading="lazy" decoding="async">
+                </picture>
+                <figcaption><strong>Vue de dessus et profil de l'<em>Investigator</em> à son départ de Port Jackson, le 22 juillet 1802.</strong> Reconstitution 3D d'après deux plans de l'Amirauté de janvier 1801 (National Maritime Museum, Greenwich, ZAZ6539 et ZAZ6540), l'étude et les plans restitués de Geeson et Sexton (1970) et le journal de Flinders. Dimensions des bas-mâts, du beaupré et des basses vergues d'après un registre de chantier cité par cette étude ; couleurs d'après une aquarelle de Sydney de J. W. Lancashire (vers 1803), où le navire désarmé sert de ponton. Près de la poupe, la serre destinée aux plantes. Les deux caronades de 18 livres, descendues dans la cale en septembre 1801, ne sont pas représentées. Les formes sous l'eau, les mâts supérieurs et le détail de la poupe sont supposés. Dans la vue 3D, le navire est sous voiles : toutes sont d'un type nommé dans le journal ; leur coupe, le vent et la mer sont imaginés.</figcaption>
+            </figure>
+            <div class="modele-3d">
+                <button type="button" class="bouton-3d" data-ouvre-3d><span>Voir l'<em>Investigator</em> en 3D</span></button>
+                <button type="button" class="visuel-3d" data-ouvre-3d>
+                    <picture>
+                        <source srcset="img/flinders/navire-investigator-visuel-3d.avif" type="image/avif">
+                        <img src="img/flinders/navire-investigator-visuel-3d.jpg" width="1100" height="2530" alt="Ouvrir la vue 3D : l'Investigator sous voiles, vu de trois quarts avant" loading="lazy" decoding="async">
+                    </picture>
+                </button>
+            </div>
+        </div>
         <div class="columns">
             <div class="text">
                 <p>L'<em>Investigator</em> est construit par Henry Rudd à Monkwearmouth, près de Sunderland : c'est alors le <em>Xenophon</em>, un charbonnier lancé en 1795 qui navigue le long de la côte nord-est de l'Angleterre. Certains ouvrages l'appellent <em>Fram</em>, mais le registre de Sunderland du 16 janvier 1796 porte déjà <em>Xenophon</em>. La Royal Navy l'achète en 1798, le fait radouber par le chantier Pitcher, puis l'arme de 22 caronades comme navire d'escorte sous le nom de HMS <em>Xenophon</em>. Commandé par George Sayer en mer du Nord, il ramène en 1799 de Hambourg le rebelle irlandais James Napper Tandy et ses compagnons.</p>
@@ -159,15 +179,8 @@
                 <p>Le 22 juillet 1802, il repart vers le nord avec le <em>Lady Nelson</em> et Bungaree, longe la Grande Barrière, franchit le détroit de Torres et lève le golfe de Carpentarie. Là, l'examen de la coque révèle des bois pourris et de graves voies d'eau : le charpentier lui donne six mois. Flinders cherche en vain un navire de remplacement à Timor puis, l'équipage miné par la dysenterie et le scorbut, rentre par l'ouest et le sud, achevant le tour du continent. Il doit abandonner en route deux ancres, retrouvées en 1973 à Middle Island, dans l'archipel de la Recherche, et aujourd'hui exposées au South Australian Maritime Museum et au National Museum of Australia.</p>
                 <p>De retour à Port Jackson le 9 juin 1803, le navire est jugé par une commission « ne valant pas d'être réparé dans aucun pays ». Flinders le laisse comme ponton et embarque sur le <em>Porpoise</em>. Réparé malgré tout en 1804, regréé en brick, l'<em>Investigator</em> rentre en Angleterre en 1805 sous le commandement de William Kent, avec Robert Brown, Ferdinand Bauer et leurs collections. Déclaré inapte à Plymouth, il devient ponton-prison, puis est vendu en décembre 1810 au marchand George Baily pour 1 253 livres.</p>
                 <p>Redevenu le <em>Xenophon</em>, il navigue encore quarante ans pour le commerce, notamment entre Londres, Bristol et Québec. En 1853, il entre à Geelong avec une cargaison de bois, puis est vendu à Melbourne et transformé en ponton. Son registre est clos en 1872 avec la mention « démoli ». Environ 260 noms donnés par Flinders datent de son voyage.</p>
-                <figure class="figure">
-                    <picture>
-                        <source srcset="img/flinders/navire-investigator-vues-fr.avif" type="image/avif">
-                        <img src="img/flinders/navire-investigator-vues-fr.jpg" width="2120" height="2426" alt="Vue de dessus et profil de l'Investigator, avec la serre et les canots à l'arrière" loading="lazy" decoding="async">
-                    </picture>
-                    <figcaption><strong>Vue de dessus et profil de l'<em>Investigator</em> à son départ de Port Jackson, le 22 juillet 1802.</strong> Reconstitution 3D d'après deux plans de l'Amirauté de janvier 1801 (National Maritime Museum, Greenwich, ZAZ6539 et ZAZ6540), l'étude et les plans restitués de Geeson et Sexton (1970) et le journal de Flinders. Dimensions des bas-mâts, du beaupré et des basses vergues d'après un registre de chantier cité par cette étude ; couleurs d'après une aquarelle de Sydney de J. W. Lancashire (vers 1803), où le navire désarmé sert de ponton. Près de la poupe, la serre destinée aux plantes. Les deux caronades de 18 livres, descendues dans la cale en septembre 1801, ne sont pas représentées. Les formes sous l'eau, les mâts supérieurs et le détail de la poupe sont supposés. Dans la vue 3D, le navire est sous voiles : toutes sont d'un type nommé dans le journal ; leur coupe, le vent et la mer sont imaginés.</figcaption>
-                </figure>
             </div>
-            <div class="fiche">
+            <div>
                 <table class="specs" aria-label="Caractéristiques du navire">
                     <tbody>
                         <tr><th>Noms</th><td><em>Xenophon</em> (1795), HMS <em>Xenophon</em> (1798), HMS <em>Investigator</em> (1801), <em>Xenophon</em> (1810)</td></tr>
@@ -189,13 +202,6 @@
                         <tr><th>Armement</th><td><ul><li>Comme sloop : 18 caronades de 32 livres et 2 de 18</li><li>Pour le voyage : 6 caronades de 12 livres, 2 de 18, 2 canons longs de 6 et 2 pierriers d'une demi-livre</li></ul></td></tr>
                     </tbody>
                 </table>
-                <button type="button" class="bouton-3d" data-ouvre-3d><span>Voir l'<em>Investigator</em> en 3D</span></button>
-                <button type="button" class="visuel-3d" data-ouvre-3d>
-                    <picture>
-                        <source srcset="img/flinders/navire-investigator-visuel-3d.avif" type="image/avif">
-                        <img src="img/flinders/navire-investigator-visuel-3d.jpg" width="1100" height="2530" alt="Ouvrir la vue 3D : l'Investigator sous voiles, vu de trois quarts avant" loading="lazy" decoding="async">
-                    </picture>
-                </button>
             </div>
         </div>
         <p class="source">Sources : <a href="https://en.wikipedia.org/wiki/HMS_Investigator_(1801)" target="_blank" rel="noopener noreferrer">Wikipédia</a> ; Matthew Flinders, <em>A Voyage to Terra Australis</em> (1814) ; N. T. Geeson et R. T. Sexton, « H.M. Sloop <em>Investigator</em> », <em>The Mariner's Mirror</em>, 56/3, 1970, p. 275-298.</p>
@@ -203,6 +209,24 @@
 
     <div data-lang="en">
         <h1>The <em>Investigator</em>, sloop of discovery (1795-1872)</h1>
+        <div class="columns visuels">
+            <figure class="figure">
+                <picture>
+                    <source srcset="img/flinders/navire-investigator-vues-en.avif" type="image/avif">
+                    <img src="img/flinders/navire-investigator-vues-en.jpg" width="2120" height="2426" alt="Top view and side profile of the Investigator, with the plant cabin and boats at the stern" loading="lazy" decoding="async">
+                </picture>
+                <figcaption><strong>Top view and side profile of the <em>Investigator</em> leaving Port Jackson on 22 July 1802.</strong> 3D reconstruction based on two Admiralty plans of January 1801 (National Maritime Museum, Greenwich, ZAZ6539 and ZAZ6540), the study and reconstructed plans by Geeson and Sexton (1970), and Flinders's journal. Dimensions of the lower masts, bowsprit and lower yards from a dockyard register cited in that study; colours after a watercolour of Sydney by J. W. Lancashire (about 1803), in which the ship lies unrigged as a hulk. Near the stern stands the plant cabin. The two 18-pounder carronades, struck into the hold in September 1801, are not shown. The underwater form, the upper masts and the details of the stern are conjectural. In the 3D view the ship is under sail: every sail is of a type named in the journal; their cut, the wind and the sea are imagined.</figcaption>
+            </figure>
+            <div class="modele-3d">
+                <button type="button" class="bouton-3d" data-ouvre-3d><span>View the <em>Investigator</em> in 3D</span></button>
+                <button type="button" class="visuel-3d" data-ouvre-3d>
+                    <picture>
+                        <source srcset="img/flinders/navire-investigator-visuel-3d.avif" type="image/avif">
+                        <img src="img/flinders/navire-investigator-visuel-3d.jpg" width="1100" height="2530" alt="Open the 3D view: the Investigator under sail, seen from the bow quarter" loading="lazy" decoding="async">
+                    </picture>
+                </button>
+            </div>
+        </div>
         <div class="columns">
             <div class="text">
                 <p>The <em>Investigator</em> was built by Henry Rudd at Monkwearmouth, near Sunderland, as the <em>Xenophon</em>, a collier launched in 1795 that worked off the north-east coast of England. Some works call her the <em>Fram</em>, but the Sunderland register of 16 January 1796 already names her <em>Xenophon</em>. The Royal Navy bought her in 1798, had her refitted by Pitcher's yard, and armed her with 22 carronades as an escort vessel under the name HMS <em>Xenophon</em>. Under George Sayer in the North Sea she brought the Irish rebel James Napper Tandy and his associates from Hamburg in 1799.</p>
@@ -211,15 +235,8 @@
                 <p>On 22 July 1802 she sailed north again with the <em>Lady Nelson</em> and Bungaree, followed the Great Barrier Reef, passed Torres Strait and surveyed the Gulf of Carpentaria. There an examination of the hull revealed rotten timbers and serious leaks: the carpenter gave her six months. Flinders looked in vain for a replacement at Timor and then, with his crew weakened by dysentery and scurvy, returned by the west and south coasts, completing the circumnavigation. On the way he had to abandon two anchors, recovered in 1973 at Middle Island in the Recherche Archipelago and now displayed at the South Australian Maritime Museum and the National Museum of Australia.</p>
                 <p>Back at Port Jackson on 9 June 1803, the ship was judged by a survey “not worth repairing in any country”. Flinders left her as a hulk and took passage in the <em>Porpoise</em>. Repaired after all in 1804 and re-rigged as a brig, the <em>Investigator</em> returned to England in 1805 under William Kent, with Robert Brown, Ferdinand Bauer and their collections. Declared unseaworthy at Plymouth, she became a prison hulk and was sold in December 1810 to the merchant George Baily for £1,253.</p>
                 <p>As the <em>Xenophon</em> once more, she traded for another forty years, notably between London, Bristol and Quebec. In 1853 she put into Geelong with a cargo of timber, was sold at Melbourne and converted into a hulk. Her register was closed in 1872 with the note “broken up”. Some 260 of the names given by Flinders date from her voyage.</p>
-                <figure class="figure">
-                    <picture>
-                        <source srcset="img/flinders/navire-investigator-vues-en.avif" type="image/avif">
-                        <img src="img/flinders/navire-investigator-vues-en.jpg" width="2120" height="2426" alt="Top view and side profile of the Investigator, with the plant cabin and boats at the stern" loading="lazy" decoding="async">
-                    </picture>
-                    <figcaption><strong>Top view and side profile of the <em>Investigator</em> leaving Port Jackson on 22 July 1802.</strong> 3D reconstruction based on two Admiralty plans of January 1801 (National Maritime Museum, Greenwich, ZAZ6539 and ZAZ6540), the study and reconstructed plans by Geeson and Sexton (1970), and Flinders's journal. Dimensions of the lower masts, bowsprit and lower yards from a dockyard register cited in that study; colours after a watercolour of Sydney by J. W. Lancashire (about 1803), in which the ship lies unrigged as a hulk. Near the stern stands the plant cabin. The two 18-pounder carronades, struck into the hold in September 1801, are not shown. The underwater form, the upper masts and the details of the stern are conjectural. In the 3D view the ship is under sail: every sail is of a type named in the journal; their cut, the wind and the sea are imagined.</figcaption>
-                </figure>
             </div>
-            <div class="fiche">
+            <div>
                 <table class="specs" aria-label="Ship specifications">
                     <tbody>
                         <tr><th>Names</th><td><em>Xenophon</em> (1795), HMS <em>Xenophon</em> (1798), HMS <em>Investigator</em> (1801), <em>Xenophon</em> (1810)</td></tr>
@@ -241,13 +258,6 @@
                         <tr><th>Armament</th><td><ul><li>As sloop: 18 × 32-pounder carronades + 2 × 18-pounder carronades</li><li>As discovery vessel: 6 × 12-pounder carronades, 2 × 18-pounder carronades, 2 × long 6-pounders and 2 × ½-pounder swivel guns</li></ul></td></tr>
                     </tbody>
                 </table>
-                <button type="button" class="bouton-3d" data-ouvre-3d><span>View the <em>Investigator</em> in 3D</span></button>
-                <button type="button" class="visuel-3d" data-ouvre-3d>
-                    <picture>
-                        <source srcset="img/flinders/navire-investigator-visuel-3d.avif" type="image/avif">
-                        <img src="img/flinders/navire-investigator-visuel-3d.jpg" width="1100" height="2530" alt="Open the 3D view: the Investigator under sail, seen from the bow quarter" loading="lazy" decoding="async">
-                    </picture>
-                </button>
             </div>
         </div>
         <p class="source">Sources: <a href="https://en.wikipedia.org/wiki/HMS_Investigator_(1801)" target="_blank" rel="noopener noreferrer">Wikipedia</a>; Matthew Flinders, <em>A Voyage to Terra Australis</em> (1814); N. T. Geeson and R. T. Sexton, “H.M. Sloop <em>Investigator</em>”, <em>The Mariner's Mirror</em>, 56/3, 1970, pp. 275-298.</p>
@@ -339,12 +349,13 @@
                 }
             };
 
-            document.querySelectorAll('[data-ouvre-3d]').forEach((bouton) => {
-                bouton.addEventListener('click', () => {
-                    fenetre.showModal();
-                    prepare();
-                });
-            });
+            const ouvre = () => {
+                fenetre.showModal();
+                prepare();
+            };
+            document.querySelectorAll('[data-ouvre-3d]').forEach((bouton) => bouton.addEventListener('click', ouvre));
+            // investigator.html#3d (liens « Maquette 3D ») ouvre directement la vue 3D ; la fermer découvre la fiche.
+            if (window.location.hash === '#3d') ouvre();
             document.getElementById('vue-3d-fermer').addEventListener('click', () => fenetre.close());
         })();
     </script>

@@ -53,27 +53,27 @@ LIEUX = {
     "au nord de Double Island Point, sous Indian Head": "north of Double Island Point, below Indian Head",
     "à l'est du détroit de Torrès, vers les Eastern Fields": "east of Torres Strait, towards the Eastern Fields",
     "au sud du cap York, à la sortie du détroit": "south of Cape York, on leaving the strait",
-    "cote nord, au large de la terre d'Arnhem": "north coast, off Arnhem Land",
-    "mer de Timor, au nord des iles Melville et Bathurst": "Timor Sea, north of Melville and Bathurst Islands",
-    "mer de Timor, dans la route de Coupang, ou l'Investigator mouille le 31 mars":
+    "côte nord, au large de la terre d'Arnhem": "north coast, off Arnhem Land",
+    "mer de Timor, au nord des îles Melville et Bathurst": "Timor Sea, north of Melville and Bathurst Islands",
+    "mer de Timor, dans la route de Coupang, où l'Investigator mouille le 31 mars":
         "Timor Sea, on the way to Coupang, where the Investigator anchored on 31 March",
-    "quatre jours apres avoir quitte Coupang, cap au sud-ouest": "four days after leaving Coupang, heading south-west",
-    "au large de la cote nord-ouest": "off the north-west coast",
-    "au large, la route s'ecarte de la terre vers le sud-ouest":
+    "quatre jours après avoir quitté Coupang, cap au sud-ouest": "four days after leaving Coupang, heading south-west",
+    "au large de la côte nord-ouest": "off the north-west coast",
+    "au large, la route s'écarte de la terre vers le sud-ouest":
         "offshore, the track bearing away from the land to the south-west",
-    "plein ocean ; le recit donne le 26 une position voisine (104,9 E / 20,6 S)":
+    "plein océan ; le récit donne le 26 une position voisine (104,9 E / 20,6 S)":
         "open ocean; the narrative gives a nearby position on the 26th (104.9 E / 20.6 S)",
-    "plein ocean, au large de la cote occidentale": "open ocean, off the western coast",
+    "plein océan, au large de la côte occidentale": "open ocean, off the western coast",
     "point le plus occidental de la route de retour": "westernmost point of the return track",
     "au sud-ouest du cap Leeuwin": "south-west of Cape Leeuwin",
-    "sud de la Nouvelle-Hollande, au large de la cote": "south of New Holland, off the coast",
-    "traversee du Grand Golfe australien": "crossing the Great Australian Bight",
+    "sud de la Nouvelle-Hollande, au large de la côte": "south of New Holland, off the coast",
+    "traversée du Grand Golfe australien": "crossing the Great Australian Bight",
     "approche de la terre de Van Diemen": "approaching Van Diemen’s Land",
-    "au sud-est de la terre de Van Diemen ; le recit donne le 30 une position voisine":
+    "au sud-est de la terre de Van Diemen ; le récit donne le 30 une position voisine":
         "south-east of Van Diemen’s Land; the narrative gives a nearby position on the 30th",
-    "detroit de Bass, la gravure porte ici « To Port Jackson »":
+    "détroit de Bass, la gravure porte ici « To Port Jackson »":
         "Bass Strait, where the engraving reads “To Port Jackson”",
-    "trois jours apres l'appareillage de Port Jackson, au large":
+    "trois jours après l'appareillage de Port Jackson, au large":
         "three days after sailing from Port Jackson, offshore",
     "au large ; la gravure grave « 1802 » par erreur, le Porpoise appareille en 1803":
         "offshore; the engraving reads “1802” in error, as the Porpoise sailed in 1803",
@@ -83,12 +83,12 @@ LIEUX = {
         "the Porpoise struck there at half past nine in the evening on 17 August and was lost along with the Cato. The mark "
         "gives the place rather than a date; it is dated here to the 18th, the morning when the castaways were on the "
         "sandbank, as Flinders himself gives the noon position for the 17th (23° 22' S, 155° 34' E)",
-    "mer de Corail, trois jours apres avoir quitte Wreck Reef": "Coral Sea, three days after leaving Wreck Reef",
-    "approche du detroit de Torres": "approaching Torres Strait",
+    "mer de Corail, trois jours après avoir quitté Wreck Reef": "Coral Sea, three days after leaving Wreck Reef",
+    "approche du détroit de Torres": "approaching Torres Strait",
     "mer d'Arafura, contre le raccord des deux feuilles": "Arafura Sea, against the join between the two sheets",
     "mer de Timor": "Timor Sea",
-    "au large de Timor ; la Cumberland relache a Coupang": "off Timor; the Cumberland put in at Coupang",
-    "ocean Indien, cap a l'ouest vers l'Ile de France": "Indian Ocean, heading west for the Ile de France",
+    "au large de Timor ; la Cumberland relâche à Coupang": "off Timor; the Cumberland put in at Coupang",
+    "océan Indien, cap à l'ouest vers l'Île de France": "Indian Ocean, heading west for the Ile de France",
 }
 
 REPERE = re.compile(re.escape(CARTE_FR) + r"au repère qu'il y a (daté|nommé) « (.+?) » — (.+)"
